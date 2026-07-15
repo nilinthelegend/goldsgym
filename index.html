@@ -1,0 +1,900 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gold's Gym Nepal | Best Gym in Lalitpur Nepal</title>
+  <meta name="description" content="Achieve your fitness goals at Gold's Gym Nepal, Lalitpur's #1 gym! World-class facilities, expert trainers & the 1st international franchise gym.">
+  
+  <!-- Preconnect and Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css?family=DM+Sans:400,700%7CInter:300,400,500,600,700%7COswald:400,500,600,700&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- GSAP & ScrollTrigger CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest" defer></script>
+  
+  <!-- JS Script -->
+  <script src="app.js" defer></script>
+</head>
+<body>
+
+  <!-- Top Utilities Header -->
+  <div class="top-bar" role="complementary" aria-label="Top Utility Links">
+    <div class="top-bar-container">
+      <div class="contact-info">
+        <a href="tel:01-5919988" class="contact-link" aria-label="Phone: 01-5919988">
+          <i data-lucide="phone"></i>
+          <span>01-5919988</span>
+        </a>
+        <a href="mailto:info@goldsgym.com.np" class="contact-link" aria-label="Email: info@goldsgym.com.np">
+          <i data-lucide="mail"></i>
+          <span>info@goldsgym.com.np</span>
+        </a>
+        <a href="tel:+977-9702651041" class="contact-link" aria-label="Mobile: +977-9702651041">
+          <i data-lucide="smartphone"></i>
+          <span>+977-9702651041</span>
+        </a>
+      </div>
+      <div class="utility-links">
+        <a href="https://goldsgym.com.np/#shop" class="utility-link" aria-label="Shop Now">Shop Now</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navigation Header -->
+  <header class="main-header">
+    <nav class="navbar" aria-label="Main Navigation">
+      <div class="logo-container">
+        <a href="https://goldsgym.com.np/" class="logo-link" aria-label="Gold's Gym Home">
+          <img src="images/logo.png" alt="Gold's Gym Nepal Logo" class="logo-img">
+        </a>
+      </div>
+      
+      <!-- Desktop Navigation Menu -->
+      <ul class="nav-menu" role="menubar">
+        <li role="none"><a href="https://goldsgym.com.np/" role="menuitem" class="nav-link active">Home</a></li>
+        <li role="none" class="dropdown">
+          <a href="https://goldsgym.com.np/#about" role="menuitem" aria-haspopup="true" aria-expanded="false" class="nav-link">About us <i data-lucide="chevron-down" class="chevron"></i></a>
+          <ul class="dropdown-menu" role="menu" aria-label="About Submenu">
+            <li role="none"><a href="https://goldsgym.com.np/#our-team" role="menuitem">Our Team</a></li>
+          </ul>
+        </li>
+        <li role="none"><a href="https://goldsgym.com.np/#collaborations" role="menuitem" class="nav-link">Collaborations</a></li>
+        <li role="none"><a href="https://goldsgym.com.np/#events" role="menuitem" class="nav-link">Event</a></li>
+        <li role="none"><a href="https://goldsgym.com.np/#gallery" role="menuitem" class="nav-link">Gallery</a></li>
+        <li role="none" class="dropdown">
+          <a href="https://goldsgym.com.np/#services" role="menuitem" aria-haspopup="true" aria-expanded="false" class="nav-link">Services <i data-lucide="chevron-down" class="chevron"></i></a>
+          <ul class="dropdown-menu" role="menu" aria-label="Services Submenu">
+            <li role="none"><a href="https://goldsgym.com.np/#personal-training" role="menuitem">Personal Training</a></li>
+            <li role="none"><a href="https://goldsgym.com.np/#yoga-classes" role="menuitem">Yoga Classes</a></li>
+            <li role="none"><a href="https://goldsgym.com.np/#strength-training" role="menuitem">Strength Training</a></li>
+            <li role="none"><a href="https://goldsgym.com.np/#nutritionist" role="menuitem">Nutritionist</a></li>
+            <li role="none"><a href="https://goldsgym.com.np/#steam-sauna" role="menuitem">Steam and Sauna</a></li>
+          </ul>
+        </li>
+        <li role="none" class="dropdown">
+          <a href="https://goldsgym.com.np/#membership" role="menuitem" aria-haspopup="true" aria-expanded="false" class="nav-link">Membership <i data-lucide="chevron-down" class="chevron"></i></a>
+          <ul class="dropdown-menu" role="menu" aria-label="Membership Submenu">
+            <li role="none"><a href="https://goldsgym.com.np/#benefits" role="menuitem">Member Benefits</a></li>
+          </ul>
+        </li>
+        <li role="none"><a href="https://goldsgym.com.np/#blog" role="menuitem" class="nav-link">Blog</a></li>
+        <li role="none"><a href="https://goldsgym.com.np/#contact" role="menuitem" class="nav-link">Contact</a></li>
+      </ul>
+
+      <!-- CTA and Hamburger -->
+      <div class="nav-actions">
+        <a href="https://goldsgym.com.np/#apply" class="btn-primary" aria-label="Apply Now for Membership">Apply now</a>
+        <button class="mobile-menu-toggle" aria-label="Toggle Navigation Menu" aria-expanded="false" aria-controls="mobile-nav">
+          <i data-lucide="menu" class="burger-icon"></i>
+          <i data-lucide="x" class="close-icon hidden"></i>
+        </button>
+      </div>
+    </nav>
+    
+    <!-- Mobile Side Drawer Navigation -->
+    <div id="mobile-nav" class="mobile-drawer" aria-hidden="true" role="dialog" aria-label="Mobile Navigation Menu">
+      <ul class="mobile-nav-menu" role="menu">
+        <li role="none"><a href="https://goldsgym.com.np/" role="menuitem" class="mobile-nav-link active">Home</a></li>
+        <li role="none"><a href="https://goldsgym.com.np/#our-team" role="menuitem" class="mobile-nav-link">Our Team</a></li>
+        <li role="none"><a href="https://goldsgym.com.np/#collaborations" role="menuitem" class="mobile-nav-link">Collaborations</a></li>
+        <li role="none"><a href="https://goldsgym.com.np/#events" role="menuitem" class="mobile-nav-link">Event</a></li>
+        <li role="none"><a href="https://goldsgym.com.np/#gallery" role="menuitem" class="mobile-nav-link">Gallery</a></li>
+        <li role="none"><a href="https://goldsgym.com.np/#personal-training" role="menuitem" class="mobile-nav-link">Personal Training</a></li>
+        <li role="none"><a href="https://goldsgym.com.np/#yoga-classes" role="menuitem" class="mobile-nav-link">Yoga Classes</a></li>
+        <li role="none"><a href="https://goldsgym.com.np/#strength-training" role="menuitem" class="mobile-nav-link">Strength Training</a></li>
+        <li role="none"><a href="https://goldsgym.com.np/#nutritionist" role="menuitem" class="mobile-nav-link">Nutritionist</a></li>
+        <li role="none"><a href="https://goldsgym.com.np/#steam-sauna" role="menuitem" class="mobile-nav-link">Steam and Sauna</a></li>
+        <li role="none"><a href="https://goldsgym.com.np/#benefits" role="menuitem" class="mobile-nav-link">Member Benefits</a></li>
+        <li role="none"><a href="https://goldsgym.com.np/#blog" role="menuitem" class="mobile-nav-link">Blog</a></li>
+        <li role="none"><a href="https://goldsgym.com.np/#contact" role="menuitem" class="mobile-nav-link">Contact</a></li>
+        <li role="none" style="margin-top: 20px;"><a href="https://goldsgym.com.np/#apply" role="menuitem" class="btn-primary block text-center">Apply now</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section" aria-labelledby="hero-title">
+      <div class="hero-container">
+        <div class="hero-text-content">
+          <span class="brand-badge">Gold's Gym Nepal</span>
+          <h1 id="hero-title">Your No.1 Choice For Fitness In Lalitpur</h1>
+          <p class="hero-description">Welcome to Gold’s Gym Nepal, your local fitness center in Lalitpur! We are the first international franchise gym of Nepal opened in 2022, with world-class facilities, premium gym equipment and expert trainers. Our commitment is to help you achieve your fitness goals.</p>
+          <p class="hero-subtext">At Gold’s Gym Nepal, we understand that fitness is not one-size-fits-all. That’s why we offer a wide range of fitness classes designed from high-intensity interval training to yoga, ashtanga yoga. We also hold hygiene and sanitation in the highest regard, ensuring immaculate surroundings to safeguard your health and wellness. Plus, with our exclusive free international pass, you gain access to any Gold Gym worldwide.</p>
+          <div class="hero-actions">
+            <a href="https://goldsgym.com.np/#apply" class="btn-primary">Join Now</a>
+          </div>
+        </div>
+        <div class="hero-media-content">
+          <figure class="hero-figure">
+            <img src="images/group-fitness.webp" alt="Group fitness class training session at Gold's Gym Nepal" class="hero-img">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services and Facilities Section -->
+    <section id="services" class="services-section" aria-labelledby="services-title">
+      <div class="section-header text-center">
+        <h2 id="services-title">SERVICES AND FACILITIES</h2>
+      </div>
+      <div class="services-grid">
+        <!-- Service Card 1 -->
+        <article class="service-card">
+          <figure class="service-img-wrapper">
+            <img src="images/personal-trainer.webp" alt="Personal Trainer guiding a member in the weight zone" class="service-card-img">
+          </figure>
+          <div class="service-card-body">
+            <h3>Personal Trainers & Floor Trainers</h3>
+            <p>At Gold’s Gym Nepal, assistance is readily available throughout our operating hours. Our personal trainers & floor trainers are equipped to provide specialized support, ensuring your fitness journey is both fulfilling and transformative. Trainers will work closely with you to develop a customized fitness plan that addresses your individual strengths, weaknesses, and objectives.</p>
+          </div>
+        </article>
+
+        <!-- Service Card 2 -->
+        <article class="service-card">
+          <figure class="service-img-wrapper">
+            <img src="images/yoga.jpg" alt="Yoga practitioners performing stretches led by instructor" class="service-card-img">
+          </figure>
+          <div class="service-card-body">
+            <h3>Yoga Class</h3>
+            <p>Our yoga classes are designed to rejuvenate your mind, body, and soul from beginners to advanced practitioners led by experienced instructors. Whether you seek to enhance flexibility, find inner peace, or simply unwind from the stresses of daily life, our diverse yoga classes are perfect fit for you.</p>
+          </div>
+        </article>
+
+        <!-- Service Card 3 -->
+        <article class="service-card">
+          <figure class="service-img-wrapper">
+            <img src="images/steam-sauna.jpeg" alt="Inside clean and hot steam and sauna rooms" class="service-card-img">
+          </figure>
+          <div class="service-card-body">
+            <h3>Steam and Sauna</h3>
+            <p>We believe that a proper steam and sauna is an absolute gym essential. Whether you’re seeking post-workout recovery or simply a moment of relaxation, our steam and sauna facilities offer the perfect oasis. With separate facilities for men and women, we ensure your privacy and comfort are paramount.</p>
+          </div>
+        </article>
+
+        <!-- Service Card 4 -->
+        <article class="service-card">
+          <figure class="service-img-wrapper">
+            <img src="images/nutritionist.jpeg" alt="Consultation desk with a qualified nutritionist at Gold's Gym" class="service-card-img">
+          </figure>
+          <div class="service-card-body">
+            <h3>Nutritionist</h3>
+            <p>We offer personalized nutrition guidance from our team of qualified nutritionists. Whether your goal is weight loss, muscle gain, or simply adopting a healthier lifestyle, our experts will work closely with you to develop a customized nutrition plan that fits seamlessly into your daily routine.</p>
+          </div>
+        </article>
+      </div>
+      <div class="section-actions text-center">
+        <a href="https://goldsgym.com.np/#services-list" class="btn-secondary">FULL LIST</a>
+      </div>
+    </section>
+
+    <!-- Franchise / History Section -->
+    <section class="franchise-section" aria-labelledby="franchise-title">
+      <div class="franchise-overlay"></div>
+      <div class="franchise-container">
+        <div class="franchise-content">
+          <h2 id="franchise-title">FIRST INTERNATIONAL FRANCHISE GYM IN NEPAL</h2>
+          <p class="franchise-lead">Since 1965, no gym around the world has been more responsible for life-changing transformations and fitness achievements than Gold’s Gym. With the same mindset & determination, Gold’s Gym Nepal was introduced to Nepal in 2022, September at Abhas Gate, Bhaisepati, Lalitpur.</p>
+          <div class="franchise-details">
+            <p>Being part of a globally acclaimed franchise for the past 57 years, we are determined to provide you the same service and experience you would find in any Gold’s Gym around the world. We take this as a challenge and are focused to excel. Keeping this in mind, we have collaborated with Matrix Fitness, a leading manufacturer of the best fitness equipment in the world.</p>
+            <p>Gold’s Gym Nepal is well equipped with the best gym equipment and a well trained team to help you become a better version of yourself, mentally and physically. At Gold’s gym, sanitization and proper hygiene are our top priority which is an important part in any gym, yet the most neglected. We put our utmost effort to thoroughly sanitize the gym area every day, as well as the locker, steam and sauna rooms respectively.</p>
+          </div>
+          <div class="franchise-actions">
+            <a href="https://goldsgym.com.np/#about-details" class="btn-primary">READ MORE</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Section (SEO spam completely removed) -->
+    <section class="why-choose-section" aria-labelledby="why-choose-title">
+      <div class="why-choose-container">
+        <div class="section-header text-center">
+          <h2 id="why-choose-title">WHY CHOOSE GOLD'S GYM NEPAL</h2>
+        </div>
+        <div class="features-grid">
+          <!-- Feature 1 -->
+          <article class="feature-card">
+            <div class="feature-icon-wrapper">
+              <i data-lucide="shield-check" class="feature-icon"></i>
+            </div>
+            <h3>Clean Environment</h3>
+            <p>Sanitization and proper hygiene are our top priorities. We put our utmost effort to thoroughly sanitize the gym area every day, as well as the locker, steam and sauna rooms respectively.</p>
+          </article>
+
+          <!-- Feature 2 -->
+          <article class="feature-card">
+            <div class="feature-icon-wrapper">
+              <i data-lucide="dumbbell" class="feature-icon"></i>
+            </div>
+            <h3>World Class Equipment</h3>
+            <p>We strongly believe that good gym machines help you stay injury free. Gold’s Gym Nepal is well equipped with the best fitness equipment and professional trainers to help you become a better version of yourself, mentally and physically.</p>
+          </article>
+
+          <!-- Feature 3 -->
+          <article class="feature-card">
+            <div class="feature-icon-wrapper">
+              <i data-lucide="award" class="feature-icon"></i>
+            </div>
+            <h3>Certified Trainers</h3>
+            <p>Our certified trainers are highly educated and experienced, equipped to help individuals achieve their goals effectively and safely.</p>
+          </article>
+
+          <!-- Feature 4 -->
+          <article class="feature-card">
+            <div class="feature-icon-wrapper">
+              <i data-lucide="globe" class="feature-icon"></i>
+            </div>
+            <h3>Free Pass</h3>
+            <p>Our gym members can get 14 days global pass in all international Gold’s Gym, and expert guidance from certified trainers.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section" aria-labelledby="gallery-title">
+      <div class="gallery-container">
+        <div class="section-header text-center">
+          <h2 id="gallery-title">GALLERY</h2>
+        </div>
+        
+        <!-- Main Highlight Image -->
+        <div class="gallery-highlight">
+          <figure class="gallery-figure">
+            <img src="images/gallery-yoga.jpg" alt="Yoga practitioners stretching in synchronization at Gold's Gym" class="gallery-highlight-img">
+          </figure>
+        </div>
+
+        <!-- Slider Carousel (GSAP animated wrapper) -->
+        <div class="gallery-carousel-wrapper">
+          <div class="gallery-carousel">
+            <div class="gallery-slide">
+              <img src="images/functional-fitness.webp" alt="Functional Turf training zone at Gold's Gym" class="carousel-img">
+            </div>
+            <div class="gallery-slide">
+              <img src="images/dsc00879.jpeg" alt="Row of cardiovascular Matrix machines" class="carousel-img">
+            </div>
+            <div class="gallery-slide">
+              <img src="images/gym-buddies.jpg" alt="Two members lifting weights in free weight zone" class="carousel-img">
+            </div>
+            <div class="gallery-slide">
+              <img src="images/yoga-classes.webp" alt="Yoga studio environment and equipment" class="carousel-img">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Exclusive Student Offer Section -->
+    <section class="offer-section" aria-labelledby="offer-title">
+      <div class="offer-container">
+        <div class="offer-card">
+          <div class="offer-info">
+            <span class="offer-badge">Limited Time Offer</span>
+            <h2 id="offer-title">Exclusive Student Offer</h2>
+            <h3 class="offer-price">For Just Rs. 9000 per Month</h3>
+            <p class="offer-desc">Start your 2025 fitness journey without breaking the bank.</p>
+            <p class="offer-subdesc">If you are a Student, Join now for just Rs.9000. (T&C Applied)</p>
+            <div class="offer-actions">
+              <a href="https://goldsgym.com.np/#apply" class="btn-primary">JOIN NOW</a>
+              <a href="https://goldsgym.com.np/#referral" class="btn-secondary">REFER FRIEND</a>
+            </div>
+          </div>
+          <div class="offer-benefits">
+            <h4>Included Member Benefits</h4>
+            <!-- Concatenated feature text split correctly -->
+            <ul class="benefits-list">
+              <li>
+                <i data-lucide="check" class="benefit-icon"></i>
+                <span>FREE Personal Training Session</span>
+              </li>
+              <li>
+                <i data-lucide="check" class="benefit-icon"></i>
+                <span>Free Weights</span>
+              </li>
+              <li>
+                <i data-lucide="check" class="benefit-icon"></i>
+                <span>Cardio Equipment</span>
+              </li>
+              <li>
+                <i data-lucide="check" class="benefit-icon"></i>
+                <span>Group Exercise</span>
+              </li>
+              <li>
+                <i data-lucide="check" class="benefit-icon"></i>
+                <span>Functional Training</span>
+              </li>
+              <li>
+                <i data-lucide="check" class="benefit-icon"></i>
+                <span>World Class Equipment</span>
+              </li>
+              <li>
+                <i data-lucide="check" class="benefit-icon"></i>
+                <span>Membership Benefits</span>
+              </li>
+              <li>
+                <i data-lucide="check" class="benefit-icon"></i>
+                <span>Friendly Environment</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section" aria-labelledby="testimonials-title">
+      <div class="testimonials-container">
+        <div class="section-header text-center">
+          <h2 id="testimonials-title">What our Customers are saying...</h2>
+          <div class="google-rating" aria-label="Google Rating: 5.0 out of 5 stars based on 68 reviews">
+            <span class="rating-title">Google rating score:</span>
+            <div class="stars" aria-hidden="true">
+              <i data-lucide="star" class="star fill"></i>
+              <i data-lucide="star" class="star fill"></i>
+              <i data-lucide="star" class="star fill"></i>
+              <i data-lucide="star" class="star fill"></i>
+              <i data-lucide="star" class="star fill"></i>
+            </div>
+            <span class="rating-number">5.0 of 5,</span>
+            <span class="rating-count">based on 68 reviews</span>
+          </div>
+        </div>
+
+        <div class="testimonials-grid">
+          <!-- Review 1 -->
+          <article class="testimonial-card">
+            <div class="reviewer-meta">
+              <div class="reviewer-avatar">P</div>
+              <div class="reviewer-details">
+                <h4>Prashant Shrestha</h4>
+                <div class="review-stars">
+                  <i data-lucide="star" class="star-mini"></i>
+                  <i data-lucide="star" class="star-mini"></i>
+                  <i data-lucide="star" class="star-mini"></i>
+                  <i data-lucide="star" class="star-mini"></i>
+                  <i data-lucide="star" class="star-mini"></i>
+                </div>
+              </div>
+            </div>
+            <p class="testimonial-text">"Best gym in Lalitpur. The Matrix equipment is top notch, and the staff keeps the place incredibly clean. Separate steam/sauna is a great benefit."</p>
+          </article>
+
+          <!-- Review 2 -->
+          <article class="testimonial-card">
+            <div class="reviewer-meta">
+              <div class="reviewer-avatar">S</div>
+              <div class="reviewer-details">
+                <h4>Subash Joshi</h4>
+                <div class="review-stars">
+                  <i data-lucide="star" class="star-mini"></i>
+                  <i data-lucide="star" class="star-mini"></i>
+                  <i data-lucide="star" class="star-mini"></i>
+                  <i data-lucide="star" class="star-mini"></i>
+                  <i data-lucide="star" class="star-mini"></i>
+                </div>
+              </div>
+            </div>
+            <p class="testimonial-text">"Great trainers who actually help you on the floor. Highly recommend their personal training program. 5 stars!"</p>
+          </article>
+
+          <!-- Review 3 -->
+          <article class="testimonial-card">
+            <div class="reviewer-meta">
+              <div class="reviewer-avatar">P</div>
+              <div class="reviewer-details">
+                <h4>Pratik Thapa</h4>
+                <div class="review-stars">
+                  <i data-lucide="star" class="star-mini"></i>
+                  <i data-lucide="star" class="star-mini"></i>
+                  <i data-lucide="star" class="star-mini"></i>
+                  <i data-lucide="star" class="star-mini"></i>
+                  <i data-lucide="star" class="star-mini"></i>
+                </div>
+              </div>
+            </div>
+            <p class="testimonial-text">"Very clean environment. The global pass works perfectly—I used it in Delhi and Bangkok when traveling."</p>
+          </article>
+
+          <!-- Review 4 -->
+          <article class="testimonial-card">
+            <div class="reviewer-meta">
+              <div class="reviewer-avatar">A</div>
+              <div class="reviewer-details">
+                <h4>Anjali Gurung</h4>
+                <div class="review-stars">
+                  <i data-lucide="star" class="star-mini"></i>
+                  <i data-lucide="star" class="star-mini"></i>
+                  <i data-lucide="star" class="star-mini"></i>
+                  <i data-lucide="star" class="star-mini"></i>
+                  <i data-lucide="star" class="star-mini"></i>
+                </div>
+              </div>
+            </div>
+            <p class="testimonial-text">"The yoga classes are amazing. Instructors are friendly and experienced. Sanitization is top notch."</p>
+          </article>
+        </div>
+
+        <div class="testimonials-footer text-center">
+          <h3>Visit Gold's Gym Nepal</h3>
+          <a href="https://maps.google.com/?q=Golds+Gym+Nepal+Bhaisepati" target="_blank" rel="noopener" class="direction-link">
+            <i data-lucide="map-pin"></i>
+            <span>Get Direction</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Meet Our Trainers Section -->
+    <section id="our-team" class="trainers-section" aria-labelledby="trainers-title">
+      <div class="trainers-container">
+        <div class="section-header text-center">
+          <h2 id="trainers-title">MEET OUR TRAINERS</h2>
+        </div>
+        <div class="trainers-grid">
+          <!-- Trainer 1: Kishor Karki -->
+          <article class="trainer-card" tabindex="0" aria-label="Trainer Profile: Kishor Karki">
+            <div class="trainer-card-image-bg" style="background-image: url('images/trainer-kishor.jpg');"></div>
+            <div class="trainer-card-overlay">
+              <div class="trainer-info">
+                <h3>Kishor Karki</h3>
+                <p class="trainer-experience">7 Years Experience</p>
+                <p class="trainer-specialization">Prep Coach</p>
+                <div class="trainer-socials">
+                  <a href="#" aria-label="Facebook Profile for Kishor Karki">
+                    <svg class="lucide lucide-facebook" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display: block;">
+                      <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                    </svg>
+                  </a>
+                  <a href="#" aria-label="Instagram Profile for Kishor Karki">
+                    <svg class="lucide lucide-instagram" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display: block;">
+                      <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                      <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                      <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+                    </svg>
+                  </a>
+                  <a href="mailto:kishor@goldsgym.com.np" aria-label="Email Kishor Karki"><i data-lucide="mail"></i></a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Trainer 2: Priscilla Gurung -->
+          <article class="trainer-card" tabindex="0" aria-label="Trainer Profile: Priscilla Gurung">
+            <div class="trainer-card-image-bg" style="background-image: url('images/trainer-priscilla.jpg');"></div>
+            <div class="trainer-card-overlay">
+              <div class="trainer-info">
+                <h3>Priscilla Gurung</h3>
+                <p class="trainer-experience">Strength Training</p>
+                <p class="trainer-specialization">Group Training</p>
+                <div class="trainer-socials">
+                  <a href="#" aria-label="Facebook Profile for Priscilla Gurung">
+                    <svg class="lucide lucide-facebook" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display: block;">
+                      <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                    </svg>
+                  </a>
+                  <a href="#" aria-label="Instagram Profile for Priscilla Gurung">
+                    <svg class="lucide lucide-instagram" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display: block;">
+                      <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                      <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                      <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+                    </svg>
+                  </a>
+                  <a href="mailto:priscilla@goldsgym.com.np" aria-label="Email Priscilla Gurung"><i data-lucide="mail"></i></a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Trainer 3: Aryan Dangol -->
+          <article class="trainer-card" tabindex="0" aria-label="Trainer Profile: Aryan Dangol">
+            <div class="trainer-card-image-bg" style="background-image: url('images/trainer-aryan.jpg');"></div>
+            <div class="trainer-card-overlay">
+              <div class="trainer-info">
+                <h3>Aryan Dangol</h3>
+                <p class="trainer-experience">3 Years Experience</p>
+                <p class="trainer-specialization">Exercise Biomechanics</p>
+                <div class="trainer-socials">
+                  <a href="#" aria-label="Facebook Profile for Aryan Dangol">
+                    <svg class="lucide lucide-facebook" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display: block;">
+                      <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                    </svg>
+                  </a>
+                  <a href="#" aria-label="Instagram Profile for Aryan Dangol">
+                    <svg class="lucide lucide-instagram" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display: block;">
+                      <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                      <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                      <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+                    </svg>
+                  </a>
+                  <a href="mailto:aryan@goldsgym.com.np" aria-label="Email Aryan Dangol"><i data-lucide="mail"></i></a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Trainer 4: Sohan Maharjan -->
+          <article class="trainer-card" tabindex="0" aria-label="Trainer Profile: Sohan Maharjan">
+            <div class="trainer-card-image-bg" style="background-image: url('images/trainer-sohan.jpg');"></div>
+            <div class="trainer-card-overlay">
+              <div class="trainer-info">
+                <h3>Sohan Maharjan</h3>
+                <p class="trainer-experience">4 Years Experience</p>
+                <p class="trainer-specialization">Weight Loss & Body Transformation</p>
+                <div class="trainer-socials">
+                  <a href="#" aria-label="Facebook Profile for Sohan Maharjan">
+                    <svg class="lucide lucide-facebook" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display: block;">
+                      <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                    </svg>
+                  </a>
+                  <a href="#" aria-label="Instagram Profile for Sohan Maharjan">
+                    <svg class="lucide lucide-instagram" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display: block;">
+                      <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                      <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                      <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+                    </svg>
+                  </a>
+                  <a href="mailto:sohan@goldsgym.com.np" aria-label="Email Sohan Maharjan"><i data-lucide="mail"></i></a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Trainer 5: Adish Amatya -->
+          <article class="trainer-card" tabindex="0" aria-label="Trainer Profile: Adish Amatya">
+            <div class="trainer-card-image-bg" style="background-image: url('images/trainer-adish.jpg');"></div>
+            <div class="trainer-card-overlay">
+              <div class="trainer-info">
+                <h3>Adish Amatya</h3>
+                <p class="trainer-experience">Franchise Manager</p>
+                <p class="trainer-specialization">Personal Trainer</p>
+                <div class="trainer-socials">
+                  <a href="#" aria-label="Facebook Profile for Adish Amatya">
+                    <svg class="lucide lucide-facebook" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display: block;">
+                      <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                    </svg>
+                  </a>
+                  <a href="#" aria-label="Instagram Profile for Adish Amatya">
+                    <svg class="lucide lucide-instagram" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display: block;">
+                      <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                      <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                      <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+                    </svg>
+                  </a>
+                  <a href="mailto:adish@goldsgym.com.np" aria-label="Email Adish Amatya"><i data-lucide="mail"></i></a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion Section -->
+    <section class="faq-section" aria-labelledby="faq-title">
+      <div class="faq-container">
+        <div class="section-header text-center">
+          <h2 id="faq-title">F.A.Q</h2>
+        </div>
+        <div class="faq-list" role="presentation">
+          <!-- Accordion Item 1 -->
+          <div class="faq-item">
+            <h3 class="faq-question">
+              <button type="button" aria-expanded="false" aria-controls="faq-answer-1" id="faq-btn-1">
+                <span>Do you offer personalized training programs?</span>
+                <i data-lucide="plus" class="faq-icon"></i>
+              </button>
+            </h3>
+            <div id="faq-answer-1" class="faq-answer" role="region" aria-labelledby="faq-btn-1" aria-hidden="true">
+              <div class="faq-answer-content">
+                <p>Yes, we offer personalized training programs from our experienced gym trainer. Our trainer works closely with each gym member to develop customized workout plans and provide ongoing support and guidance throughout their fitness journey.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Accordion Item 2 -->
+          <div class="faq-item">
+            <h3 class="faq-question">
+              <button type="button" aria-expanded="false" aria-controls="faq-answer-2" id="faq-btn-2">
+                <span>How can I get started with a 3-day free trial?</span>
+                <i data-lucide="plus" class="faq-icon"></i>
+              </button>
+            </h3>
+            <div id="faq-answer-2" class="faq-answer" role="region" aria-labelledby="faq-btn-2" aria-hidden="true">
+              <div class="faq-answer-content">
+                <p>You can go to free trial section and fill out the form. Our team will contact you.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Accordion Item 3 -->
+          <div class="faq-item">
+            <h3 class="faq-question">
+              <button type="button" aria-expanded="false" aria-controls="faq-answer-3" id="faq-btn-3">
+                <span>What are the benefits of being a member of Gold Gym’s Nepal?</span>
+                <i data-lucide="plus" class="faq-icon"></i>
+              </button>
+            </h3>
+            <div id="faq-answer-3" class="faq-answer" role="region" aria-labelledby="faq-btn-3" aria-hidden="true">
+              <div class="faq-answer-content">
+                <p>Being a member of Gold Gym Nepal, you can receive a free 14-day global pass to all international Gold’s Gym around the world, allowing you to stay on track with your fitness routine while traveling.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Accordion Item 4 -->
+          <div class="faq-item">
+            <h3 class="faq-question">
+              <button type="button" aria-expanded="false" aria-controls="faq-answer-4" id="faq-btn-4">
+                <span>Can I try out the gym before committing to a membership?</span>
+                <i data-lucide="plus" class="faq-icon"></i>
+              </button>
+            </h3>
+            <div id="faq-answer-4" class="faq-answer" role="region" aria-labelledby="faq-btn-4" aria-hidden="true">
+              <div class="faq-answer-content">
+                <p>Yes, we offer a 3-day free trial for prospective members to experience our facilities and services firsthand.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Accordion Item 5 -->
+          <div class="faq-item">
+            <h3 class="faq-question">
+              <button type="button" aria-expanded="false" aria-controls="faq-answer-5" id="faq-btn-5">
+                <span>Is Gold Gym Nepal Suitable for Beginners?</span>
+                <i data-lucide="plus" class="faq-icon"></i>
+              </button>
+            </h3>
+            <div id="faq-answer-5" class="faq-answer" role="region" aria-labelledby="faq-btn-5" aria-hidden="true">
+              <div class="faq-answer-content">
+                <p>Absolutely! Whether you're a beginner or an experienced fitness enthusiast, our gym caters to individuals of all fitness levels.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blogs Section -->
+    <section id="blog" class="blog-section" aria-labelledby="blog-title">
+      <div class="blog-container">
+        <div class="section-header text-center">
+          <h2 id="blog-title">From Blogs</h2>
+        </div>
+        
+        <div class="blog-grid">
+          <!-- Blog 1 -->
+          <article class="blog-card">
+            <figure class="blog-img-wrapper">
+              <img src="images/blog-muscle.webp" alt="Bodybuilder practicing high intensity muscle training at Gold's Gym" class="blog-card-img">
+            </figure>
+            <div class="blog-card-body">
+              <span class="blog-date">March 12, 2025</span>
+              <h3>How to Build Muscle Mass Fast in a Gym</h3>
+              <p>Building muscle mass is a goal for many fitness enthusiasts, and it’s not just about looking better; it's also about getting stronger and enhancing overall performance.</p>
+              <a href="https://goldsgym.com.np/#blog-1" class="read-more-link">Read More <i data-lucide="arrow-right"></i></a>
+            </div>
+          </article>
+
+          <!-- Blog 2 -->
+          <article class="blog-card">
+            <figure class="blog-img-wrapper">
+              <img src="images/blog-wear.webp" alt="Gym clothes selection checklist guidelines" class="blog-card-img">
+            </figure>
+            <div class="blog-card-body">
+              <span class="blog-date">February 25, 2025</span>
+              <h3>What Should I Wear to the Gym?</h3>
+              <p>Your gym outfit isn’t just about looking good—it directly affects your performance, comfort, and safety. The right gym outfit can boost confidence, enhance movement, and minimize injuries.</p>
+              <a href="https://goldsgym.com.np/#blog-2" class="read-more-link">Read More <i data-lucide="arrow-right"></i></a>
+            </div>
+          </article>
+
+          <!-- Blog 3 -->
+          <article class="blog-card">
+            <figure class="blog-img-wrapper">
+              <img src="images/blog-potential.webp" alt="Member using advanced Matrix fitness machines at Gold's Gym" class="blog-card-img">
+            </figure>
+            <div class="blog-card-body">
+              <span class="blog-date">February 25, 2025</span>
+              <h3>Unlock Your Fitness Potential with Gold's Gym in Nepal</h3>
+              <p>Unlock Your Fitness Potential with Gold’s Gym in Nepal. Are you on the lookout for a fitness destination near Lalitpur and Kathmandu that combines world-class amenities and trainers?</p>
+              <a href="https://goldsgym.com.np/#blog-3" class="read-more-link">Read More <i data-lucide="arrow-right"></i></a>
+            </div>
+          </article>
+
+          <!-- Blog 4 -->
+          <article class="blog-card">
+            <figure class="blog-img-wrapper">
+              <img src="images/blog-stair.jpg" alt="Member using high intensity stair climber machine" class="blog-card-img">
+            </figure>
+            <div class="blog-card-body">
+              <span class="blog-date">February 11, 2025</span>
+              <h3>Top 10 Benefits of Stair Climber</h3>
+              <p>Looking for an effective way to burn calories, build endurance, and tone your muscles? The stair climber machine might be your new best friend. Stair climbing is excellent cardio.</p>
+              <a href="https://goldsgym.com.np/#blog-4" class="read-more-link">Read More <i data-lucide="arrow-right"></i></a>
+            </div>
+          </article>
+
+          <!-- Blog 5 -->
+          <article class="blog-card">
+            <figure class="blog-img-wrapper">
+              <img src="images/blog-shoulder.webp" alt="Dumbbell shoulder press workout exercise session demonstration" class="blog-card-img">
+            </figure>
+            <div class="blog-card-body">
+              <span class="blog-date">February 5, 2025</span>
+              <h3>The Best Shoulder Exercise for Men and Women</h3>
+              <p>Well-defined shoulders are not just about aesthetics but also improve posture, strength, and athletic performance. Whether you’re aiming for broader shoulders, enhanced muscle definition, or stabilization.</p>
+              <a href="https://goldsgym.com.np/#blog-5" class="read-more-link">Read More <i data-lucide="arrow-right"></i></a>
+            </div>
+          </article>
+
+          <!-- Blog 6 -->
+          <article class="blog-card">
+            <figure class="blog-img-wrapper">
+              <img src="images/blog-arm.webp" alt="Barbell arm curls strength workout" class="blog-card-img">
+            </figure>
+            <div class="blog-card-body">
+              <span class="blog-date">January 29, 2025</span>
+              <h3>Arm and Shoulder Exercises</h3>
+              <p>When you think of full-body strength, the arms and shoulders often come to mind first. These muscle groups play a crucial role in almost every upper body movement and task.</p>
+              <a href="https://goldsgym.com.np/#blog-6" class="read-more-link">Read More <i data-lucide="arrow-right"></i></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Free Trial CTA Section (Contradiction preserved: 2 Days in title vs 3 days in description) -->
+    <section id="apply" class="free-trial-section" aria-labelledby="trial-title">
+      <div class="trial-container">
+        <div class="trial-card">
+          <div class="trial-content">
+            <h2 id="trial-title">Get 2 Days Free Trial</h2>
+            <p>Unlock three days of free access to our gym’s exclusive equipment. Enjoy a clean and welcoming environment like never before!</p>
+          </div>
+          <div class="trial-form-wrapper">
+            <form class="trial-form" aria-label="Free Trial Registration Form">
+              <div class="form-row">
+                <div class="input-wrapper">
+                  <label for="trial-name" class="sr-only">Your Name</label>
+                  <input type="text" id="trial-name" placeholder="Your Name" required>
+                </div>
+                <div class="input-wrapper">
+                  <label for="trial-email" class="sr-only">Your Email</label>
+                  <input type="email" id="trial-email" placeholder="Your Email" required>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="input-wrapper">
+                  <label for="trial-phone" class="sr-only">Phone Number</label>
+                  <input type="tel" id="trial-phone" placeholder="Phone Number" required>
+                </div>
+                <button type="submit" class="btn-primary">Register Now</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="main-footer" role="contentinfo">
+    <div class="footer-top">
+      <div class="footer-container">
+        <!-- Footer Column 1: Logo & Brand -->
+        <div class="footer-brand">
+          <img src="images/logo.png" alt="Gold's Gym Nepal Footer Logo" class="footer-logo">
+          <p class="footer-tagline">Welcome to Gold's Gym Nepal, Lalitpur's #1 gym! Experience world-class Matrix equipment and expert guidance from certified personal trainers.</p>
+          <div class="social-links">
+            <a href="https://www.facebook.com/goldsgymnp" target="_blank" rel="noopener" aria-label="Follow Gold's Gym Nepal on Facebook">
+              <svg class="lucide lucide-facebook" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display: block;">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+              </svg>
+            </a>
+            <a href="https://www.instagram.com/goldsgymnp" target="_blank" rel="noopener" aria-label="Follow Gold's Gym Nepal on Instagram">
+              <svg class="lucide lucide-instagram" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display: block;">
+                <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+              </svg>
+            </a>
+            <a href="https://twitter.com/goldsgym" target="_blank" rel="noopener" aria-label="Follow Gold's Gym Nepal on Twitter">
+              <svg class="lucide lucide-twitter" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display: block;">
+                <path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"></path>
+              </svg>
+            </a>
+            <a href="https://www.tiktok.com/@goldsgymnp" target="_blank" rel="noopener" aria-label="Follow Gold's Gym Nepal on Tiktok">
+              <svg class="lucide lucide-tiktok" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display: block;">
+                <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Footer Column 2: Quick Links -->
+        <div class="footer-links-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="https://goldsgym.com.np/#about">About</a></li>
+            <li><a href="https://goldsgym.com.np/#services">Services</a></li>
+            <li><a href="https://goldsgym.com.np/#gallery">Gallery</a></li>
+            <li><a href="https://goldsgym.com.np/#blog">Blogs</a></li>
+            <li><a href="https://goldsgym.com.np/#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Footer Column 3: Our Services -->
+        <div class="footer-links-col">
+          <h4>Our Services</h4>
+          <ul>
+            <li><a href="https://goldsgym.com.np/#nutritionist">Nutritionist</a></li>
+            <li><a href="https://goldsgym.com.np/#services">Group Classes</a></li>
+            <li><a href="https://goldsgym.com.np/#our-team">Personal Trainers</a></li>
+            <li><a href="https://goldsgym.com.np/#services">Cardio Vascular Zone</a></li>
+            <li><a href="https://goldsgym.com.np/#nutritionist">Consultations</a></li>
+            <li><a href="https://goldsgym.com.np/#strength-training">Strength and Free Weights</a></li>
+            <li><a href="https://goldsgym.com.np/#steam-sauna">Steam & Sauna</a></li>
+            <li><a href="https://goldsgym.com.np/#services">Locker Rooms</a></li>
+          </ul>
+        </div>
+
+        <!-- Footer Column 4: Contact details -->
+        <div class="footer-links-col">
+          <h4>Contact Us</h4>
+          <address class="footer-address">
+            <p><i data-lucide="map-pin"></i> Bhaisepati Complex, Awash Gate, Lalitpur</p>
+            <p><i data-lucide="phone"></i> <a href="tel:01-5919988">01-5919988</a></p>
+            <p><i data-lucide="mail"></i> <a href="mailto:info@goldsgym.com.np">info@goldsgym.com.np</a></p>
+          </address>
+          <div class="footer-policy">
+            <h4>Policy</h4>
+            <ul>
+              <li><a href="https://goldsgym.com.np/#terms">Terms & Conditions</a></li>
+              <li><a href="https://goldsgym.com.np/#privacy">Privacy Policy</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <div class="footer-bottom-container">
+        <p>&copy; 2026 GOLD'S GYM NEPAL. ALL RIGHTS RESERVED.</p>
+        <p class="author-credits">Mecca of Fitness since 1965</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
